@@ -6,7 +6,7 @@ Most of us already use Copilot to write code. Today we go further — **we teach
 
 ## 🎯 The Format
 
-- **Duration:** ~2 hours of build time, 30 min for demos
+- **Duration:** ~1.5 hours of build time, 30 min for demos
 - **Team size:** Solo or pairs (pairs strongly encouraged)
 - **Pick your lane:** Three challenges, three difficulty curves. Choose one or more based on your interests and experience.
 - **Definition of "done":** A working artefact in a branch + a 2-minute show-and-tell
@@ -77,7 +77,7 @@ Most of us already use Copilot to write code. Today we go further — **we teach
 
 **Stretch goals:**
 
-- Add streaming responses with proper delta event handling
+- Add streaming responses
 - Persist sessions so users can resume conversations
 - Wire in tool-use so the agent can hit a real retail API
 
