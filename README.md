@@ -73,14 +73,6 @@ Most of us already use Copilot to write code. Today we go further — **we teach
 - Recipes: **[awesome-copilot Cookbook → copilot-sdk](https://github.com/github/awesome-copilot/tree/main/cookbook/copilot-sdk)** — copy-paste examples for .NET, Go, Java, Node.js, and Python covering session management, file ops, error handling.
 - Pick a recipe in your language and get it running end-to-end before you customise.
 
-
-
-**Stretch goals:**
-
-- Add streaming responses
-- Persist sessions so users can resume conversations
-- Wire in tool-use so the agent can hit a real retail API
-
 **Done looks like:** A runnable demo on localhost showing your app having a real conversation with a Copilot agent.
 
 ---
